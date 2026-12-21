@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bipartite-hall-audit"
+version = "0.1.0"
+description = "Audit maximum matchings, Hall obstructions, and allowed edges in balanced bipartite graphs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+bipartite-hall-audit = "bipartite_hall_audit:main"
+
+[tool.setuptools]
+py-modules = ["bipartite_hall_audit"]
